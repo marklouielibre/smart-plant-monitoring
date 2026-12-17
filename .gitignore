@@ -1,0 +1,13 @@
+# PlatformIO & build outputs
+.pio/
+.vscode/
+build/
+
+# Secrets & local configuration
+sdkconfig
+sdkconfig.old
+config.h
+include/secrets.h
+.env
+*.pem
+*.key
