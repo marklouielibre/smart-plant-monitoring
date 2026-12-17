@@ -7,6 +7,7 @@
 #include "esp_timer.h"
 #include "monitoring.h"
 #include "wifi_manager.h"
+#include "notifications.h"
 
 static const char *TAG = "APP";
 
@@ -68,7 +69,7 @@ static void monitor_task(void *arg)
     }
 }
 
-// Task 3: Notification Dispatcher (waits for real WIFI_CONNECTED_BIT)
+// Task 3: Notification Dispatcher (waits for WIFI_CONNECTED_BIT)
 static void notify_task(void *arg)
 {
     notify_event_t event;
@@ -80,19 +81,15 @@ static void notify_task(void *arg)
                                 pdFALSE, pdTRUE, portMAX_DELAY);
 
             wifi_manager_get_timestamp(ts_buf, sizeof(ts_buf));
-            ESP_LOGI(TAG,
-                     "[DISPATCH] %s | %s | T=%.1f C | RH=%.1f %% | Soil=%s (%d%%) | Time=%s",
-                     event.plant_id, event.reason,
-                     event.temperature_c, event.humidity_pct,
-                     soil_state_to_str(event.new_state), event.moisture_pct,
-                     ts_buf);
+            ESP_LOGI(TAG, "Dispatching confirmed event at %s", ts_buf);
+            notify_dispatch_all(&event, ts_buf);
         }
     }
 }
 
 void app_main(void)
 {
-    ESP_LOGI(TAG, "Starting Smart Plant Monitoring System (Milestone 4)");
+    ESP_LOGI(TAG, "Starting Smart Plant Monitoring System (Milestone 5)");
 
     sensor_queue    = xQueueCreate(8, sizeof(sensor_reading_t));
     notify_queue    = xQueueCreate(4, sizeof(notify_event_t));
@@ -102,5 +99,5 @@ void app_main(void)
 
     xTaskCreate(sensor_task,  "sensor_task",  3072, NULL, 5, NULL);
     xTaskCreate(monitor_task, "monitor_task", 3072, NULL, 4, NULL);
-    xTaskCreate(notify_task,  "notify_task",  4096, NULL, 3, NULL);
+    xTaskCreate(notify_task,  "notify_task",  8192, NULL, 3, NULL);
 }
