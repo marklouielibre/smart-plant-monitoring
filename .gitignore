@@ -11,3 +11,9 @@ include/secrets.h
 .env
 *.pem
 *.key
+
+# Backup and temporary files
+*.bak
+*.orig
+sdkconfig.old
+*.log
