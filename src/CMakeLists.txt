@@ -1,3 +1,5 @@
-idf_component_register(SRCS "main.c"
-                       INCLUDE_DIRS "."
-                       REQUIRES monitoring wifi_manager notifications)
+idf_component_register(
+    SRCS "main.c"
+    INCLUDE_DIRS "."
+    REQUIRES freertos esp_timer esp_adc driver monitoring wifi_manager notifications
+)
