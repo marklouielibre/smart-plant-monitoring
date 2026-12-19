@@ -16,13 +16,10 @@
 #define TELEGRAM_BOT_TOKEN          "YOUR_BOT_TOKEN"
 #define TELEGRAM_CHAT_ID            "YOUR_CHAT_ID"
 
-// Meta WhatsApp Cloud API
-#define WHATSAPP_ACCESS_TOKEN       "YOUR_META_ACCESS_TOKEN"
-#define WHATSAPP_PHONE_NUMBER_ID    "YOUR_PHONE_NUMBER_ID"
-#define WHATSAPP_RECIPIENT_NUMBER   "639XXXXXXXXX"
+// Discord Webhook (free, no bot required)
+#define DISCORD_WEBHOOK_URL         "https://discord.com/api/webhooks/YOUR_ID/YOUR_TOKEN"
 
-// X (formerly Twitter) API v2 (OAuth 2.0 Bearer/User Token or approved relay)
-#define X_API_ENDPOINT              "https://api.x.com/2/tweets"
-#define X_ACCESS_TOKEN              "YOUR_X_USER_ACCESS_TOKEN"
+// ntfy Push Notifications (free, pick a hard-to-guess topic name)
+#define NTFY_TOPIC                  "bca152-plant-youruniqueid"
 
 #endif // SECRETS_H
