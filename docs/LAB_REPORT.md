@@ -6,9 +6,7 @@
 | --- | --- |
 | Project Title | Smart Plant Monitoring System |
 | Author | Mark Louie Libre |
-| Course / Subject | [Fill In] |
-| Instructor | [Fill In] |
-| Date | [Fill In] |
+| Course / Subject | BCA152 |
 | Repository URL | <https://github.com/marklouielibre/smart-plant-monitoring> |
 
 ## Abstract
