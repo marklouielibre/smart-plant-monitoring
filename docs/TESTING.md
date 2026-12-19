@@ -13,4 +13,4 @@
 | **NORMAL Recovery** | Turn potentiometer back to middle range and hold | Recovery/NORMAL notification dispatches cleanly across all 4 channels |
 | **WET Transition** | Turn potentiometer up into WET range and hold | WET alert dispatches cleanly across all 4 channels |
 | **Environmental Delta** | Warm or breathe gently near the DHT11 to shift temp/humidity | Delta alert fires with updated temperature and humidity readings |
-| **Channel Retry** | Temporarily simulate a transient request failure | Worker logs retry attempt and recovers without blocking sibling channels |
+| **Channel Failure Isolation** | Temporarily simulate a transient request failure in one service | The failed channel is invoked once. Independent sibling workers can continue. The current source does not retry the failed request, so retry acceptance remains pending implementation. |
