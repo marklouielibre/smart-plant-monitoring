@@ -5,7 +5,7 @@
 | Field | Information |
 | --- | --- |
 | Project Title | Smart Plant Monitoring System |
-| Author | Mark Louie Libre |
+| Authors | Mark Louie Libre, Ariane Martin, Sofiah Mariell Silao |
 | Course / Subject | BCA152 |
 | Repository URL | <https://github.com/marklouielibre/smart-plant-monitoring> |
 
