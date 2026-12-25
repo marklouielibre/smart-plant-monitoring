@@ -8,7 +8,7 @@ The video presents my laboratory implementation, including the ESP32 (`esp32dev`
 
 **Google Drive Link:**
 
-[Watch the Smart Plant Monitoring System Laboratory Video Documentation](https://drive.google.com/file/d/1KXLJa7o_eCFMa5EbTFk1bXGXO7TANtO-/view?usp=drive_link)
+[Watch the Smart Plant Monitoring System Laboratory Video Documentation](https://drive.google.com/drive/folders/1D_N-s1l4VURGQ9tO581WB0YYFDWoCsBH?usp=drive_link)
 
 ## Purpose
 
